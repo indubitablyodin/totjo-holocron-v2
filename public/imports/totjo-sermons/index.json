@@ -1,7 +1,40 @@
 {
-  "importedAt": "2026-12-11T00:04:36.000Z",
-  "checksum": "fnv1a-fbd7dc55",
+  "importedAt": "2026-12-12T00:26:52.000Z",
+  "checksum": "fnv1a-35966c03",
   "documents": [
+    {
+      "id": "sermon-be-the-magic",
+      "slug": "be-the-magic",
+      "title": "Be the Magic",
+      "summary": "Recently, I closed a safety huddle at work that was over the topic of Holiday Safety. I left my workgroup with these final items to remember this Holiday Season, which I will re...",
+      "authorityClass": "sermon",
+      "documentType": "sermon",
+      "sourceId": "totjo-sermons",
+      "bodyMarkdown": "",
+      "tags": [
+        "sermon",
+        "author:chaotishrabe",
+        "year:2026"
+      ],
+      "version": 1,
+      "origin": "synced",
+      "source": {
+        "sourceType": "public-totjo-page",
+        "sourceUrls": [
+          "https://templeofthejediorder.org/sermons",
+          "https://templeofthejediorder.org/sermons/be-the-magic"
+        ],
+        "attribution": "Temple of the Jedi Order",
+        "approvalStatus": "review-required",
+        "provenanceStatus": "recorded"
+      },
+      "sourceUrl": "https://templeofthejediorder.org/sermons/be-the-magic",
+      "author": "ChaotishRabe",
+      "sortOrder": 0,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
+      "checksum": "fnv1a-2127f2e5"
+    },
     {
       "id": "sermon-special-days",
       "slug": "special-days",
@@ -30,9 +63,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/special-days",
       "author": "ChaotishRabe",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-463ea582"
     },
     {
@@ -63,9 +96,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/time-to-say-no",
       "author": "An MingLong",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-6b895f55"
     },
     {
@@ -96,9 +129,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/happy-samhain-halloween",
       "author": "Serenity Amyntas",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "publishedAt": "2026-10-30T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-248df549"
     },
     {
@@ -129,9 +162,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-price-of-knowing-a-fools-sacrifice-to-become-wise",
       "author": "Greybeard",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "publishedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-c2ce235f"
     },
     {
@@ -162,9 +195,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/are-you-making-coffee-or-wine",
       "author": "ChaotishRabe",
-      "sortOrder": 4,
+      "sortOrder": 5,
       "publishedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-24077f53"
     },
     {
@@ -195,9 +228,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/may-the-wut-do-wut-now",
       "author": "Atticus",
-      "sortOrder": 5,
+      "sortOrder": 6,
       "publishedAt": "2026-10-02T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-2ea7fe93"
     },
     {
@@ -228,9 +261,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/purpose-in-life",
       "author": "Atticus",
-      "sortOrder": 6,
+      "sortOrder": 7,
       "publishedAt": "2026-09-25T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-c03279c7"
     },
     {
@@ -261,9 +294,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/bruised-and-bleeding",
       "author": "Morkano",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "publishedAt": "2026-08-28T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
       "checksum": "fnv1a-6e79f09d"
     },
     {
@@ -294,43 +327,10 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/vocabulario-vocabulary",
       "author": "ChaotishRabe",
-      "sortOrder": 8,
-      "publishedAt": "2026-08-22T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
-      "checksum": "fnv1a-9e2ebaab"
-    },
-    {
-      "id": "sermon-sliced-black-olives",
-      "slug": "sliced-black-olives",
-      "title": "Sliced Black Olives",
-      "summary": "I think anyone who lives in a community that is culturally diverse may understand the complexity of finding culturally “authentic” food. Here in Texas, the line blurs between “T...",
-      "authorityClass": "sermon",
-      "documentType": "sermon",
-      "sourceId": "totjo-sermons",
-      "bodyMarkdown": "",
-      "tags": [
-        "sermon",
-        "author:chaotishrabe",
-        "year:2026"
-      ],
-      "version": 1,
-      "origin": "synced",
-      "source": {
-        "sourceType": "public-totjo-page",
-        "sourceUrls": [
-          "https://templeofthejediorder.org/sermons",
-          "https://templeofthejediorder.org/sermons/sliced-black-olives"
-        ],
-        "attribution": "Temple of the Jedi Order",
-        "approvalStatus": "review-required",
-        "provenanceStatus": "recorded"
-      },
-      "sourceUrl": "https://templeofthejediorder.org/sermons/sliced-black-olives",
-      "author": "ChaotishRabe",
       "sortOrder": 9,
-      "publishedAt": "2026-08-14T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:04:36.000Z",
-      "checksum": "fnv1a-a40c82a3"
+      "publishedAt": "2026-08-22T00:00:00.000Z",
+      "updatedAt": "2026-12-12T00:26:52.000Z",
+      "checksum": "fnv1a-9e2ebaab"
     }
   ]
 }
