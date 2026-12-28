@@ -1,7 +1,40 @@
 {
-  "importedAt": "2026-12-26T14:08:06.000Z",
-  "checksum": "fnv1a-c825da50",
+  "importedAt": "2026-12-28T17:43:45.000Z",
+  "checksum": "fnv1a-dec32553",
   "documents": [
+    {
+      "id": "sermon-intentional-action",
+      "slug": "intentional-action",
+      "title": "Intentional Action",
+      "summary": "Good MAE, and Happy Holidays to those who celebrate them. Today marks the feast day: Anniversary Day. A short history: on December 14th, TotJO’s articles of incorporation were r...",
+      "authorityClass": "sermon",
+      "documentType": "sermon",
+      "sourceId": "totjo-sermons",
+      "bodyMarkdown": "",
+      "tags": [
+        "sermon",
+        "author:chaotishrabe",
+        "year:2026"
+      ],
+      "version": 1,
+      "origin": "synced",
+      "source": {
+        "sourceType": "public-totjo-page",
+        "sourceUrls": [
+          "https://templeofthejediorder.org/sermons",
+          "https://templeofthejediorder.org/sermons/intentional-action"
+        ],
+        "attribution": "Temple of the Jedi Order",
+        "approvalStatus": "review-required",
+        "provenanceStatus": "recorded"
+      },
+      "sourceUrl": "https://templeofthejediorder.org/sermons/intentional-action",
+      "author": "ChaotishRabe",
+      "sortOrder": 0,
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
+      "checksum": "fnv1a-904b9180"
+    },
     {
       "id": "sermon-the-magic-isnt-just-seasonal",
       "slug": "the-magic-isnt-just-seasonal",
@@ -30,9 +63,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-magic-isnt-just-seasonal",
       "author": "ChaotishRabe",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-1a4d579a"
     },
     {
@@ -63,9 +96,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/be-the-magic",
       "author": "ChaotishRabe",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-2127f2e5"
     },
     {
@@ -96,9 +129,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/special-days",
       "author": "ChaotishRabe",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-463ea582"
     },
     {
@@ -129,9 +162,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/time-to-say-no",
       "author": "An MingLong",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-6b895f55"
     },
     {
@@ -162,9 +195,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/happy-samhain-halloween",
       "author": "Serenity Amyntas",
-      "sortOrder": 4,
+      "sortOrder": 5,
       "publishedAt": "2026-10-30T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-248df549"
     },
     {
@@ -195,9 +228,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-price-of-knowing-a-fools-sacrifice-to-become-wise",
       "author": "Greybeard",
-      "sortOrder": 5,
+      "sortOrder": 6,
       "publishedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-c2ce235f"
     },
     {
@@ -228,9 +261,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/are-you-making-coffee-or-wine",
       "author": "ChaotishRabe",
-      "sortOrder": 6,
+      "sortOrder": 7,
       "publishedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-24077f53"
     },
     {
@@ -261,9 +294,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/may-the-wut-do-wut-now",
       "author": "Atticus",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "publishedAt": "2026-10-02T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
       "checksum": "fnv1a-2ea7fe93"
     },
     {
@@ -294,43 +327,10 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/purpose-in-life",
       "author": "Atticus",
-      "sortOrder": 8,
-      "publishedAt": "2026-09-25T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
-      "checksum": "fnv1a-c03279c7"
-    },
-    {
-      "id": "sermon-bruised-and-bleeding",
-      "slug": "bruised-and-bleeding",
-      "title": "Bruised and Bleeding",
-      "summary": "Let me begin with a little story time. I grew up having nosebleeds when the weather changed, I bruised easily, bleeds from little cuts would keep right on bleeding. I ignored th...",
-      "authorityClass": "sermon",
-      "documentType": "sermon",
-      "sourceId": "totjo-sermons",
-      "bodyMarkdown": "",
-      "tags": [
-        "sermon",
-        "author:morkano",
-        "year:2026"
-      ],
-      "version": 1,
-      "origin": "synced",
-      "source": {
-        "sourceType": "public-totjo-page",
-        "sourceUrls": [
-          "https://templeofthejediorder.org/sermons",
-          "https://templeofthejediorder.org/sermons/bruised-and-bleeding"
-        ],
-        "attribution": "Temple of the Jedi Order",
-        "approvalStatus": "review-required",
-        "provenanceStatus": "recorded"
-      },
-      "sourceUrl": "https://templeofthejediorder.org/sermons/bruised-and-bleeding",
-      "author": "Morkano",
       "sortOrder": 9,
-      "publishedAt": "2026-08-28T00:00:00.000Z",
-      "updatedAt": "2026-12-26T14:08:06.000Z",
-      "checksum": "fnv1a-6e79f09d"
+      "publishedAt": "2026-09-25T00:00:00.000Z",
+      "updatedAt": "2026-12-28T17:43:45.000Z",
+      "checksum": "fnv1a-c03279c7"
     }
   ]
 }
