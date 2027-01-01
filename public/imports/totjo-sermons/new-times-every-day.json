@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "sermon-new-times-every-day",
+    "slug": "new-times-every-day",
+    "title": "New Times... Every Day",
+    "summary": "Friends, fellow siblings in the Force, and guests standing together at the start of a new year",
+    "authorityClass": "sermon",
+    "documentType": "sermon",
+    "sourceId": "totjo-sermons",
+    "bodyMarkdown": "Friends, fellow siblings in the Force, and guests standing together at the start of a new year\n\nMay peace find you.\n\nWhen the calendar turns, January can feel like a reset button: a bold promise to become a different person overnight. But the Doctrine of the Temple of the Jedi Order reminds us that the Force doesn’t demand a dramatic reinvention. It calls us to grow in awareness. A new year isn’t a blank page so much as a mirror. Before we make plans for the months ahead, we need to take an honest look at the landscape of our own minds. There has been so much conflict in the world, so many emotions running high. Which is good, after a fashion; We need to talk, to argue. Peace can not take hold if we hold our resentments close. We can not keep our own integrity, if we do not speak truth respectfully.\n\nIn the Maxims, meditation isn’t an escape from reality or a way to avoid difficult feelings. It’s a quiet space where we can face what is, without turning away, and let the Force guide our sight. Self-inspection can begin with one simple, uneasy question: What really shaped my year—not what I meant to do, but what I kept doing and do I need to change?\n\nThe Maxims: beliefs shape thoughts, thoughts shape words, words shape actions, actions become habits, habits form values, and values guide our destiny. If we hope for a different destiny in the year ahead, we can’t just dress up our resolutions. These habits can be changed, like grains of sand, they can be moved. We need to follow our habits back to the beliefs that quietly sustain them.\n\nOften I have seen people hold themselves back, compromise when they should hold their ground. Health requires exercise of muscles. The same applies to our habits. Fear, anger, hatred, and aggression as part of the limits we face as incarnate, organic beings. But self-inspection stops being useful when it turns into self-punishment. A Jedi learns to notice when those shadows begin to take root—and to meet them not with self-loathing, but with the compassion, pardon, hope, and love needed to restore balance to lives so often out of it.\n\nLook back on last year’s points of friction with that same sense of balance:\n\nWhere did self-control give way to reactivity, or discretion slip into silence?\n\nWhere did a seemingly small compromise put integrity to the test, remembering that no lapse is truly minor?\n\nDid we let compassion fade because we forgot empathetic joy—the counterbalance that lets us share in other’s lives?\n\nWhile the new year is arbitrary, we often see it as a symbol. So, in danger of contradicting myself, I think we should use that symbol. Empower it to be a focus for change. Not in our past, but in our future.\n\nUse the wisdom we have received and learned through hard work this year. Step out of 2026 with intention and focus. Step into 2027, determined to be a better version of yourself.\n\nKeep warmth in your heart and dedication to your purpose in your mind.\n\nEveryday is a chance to be better, even if you do everything right.\n\nMay The Force Be With You and Happy New Year",
+    "tags": [
+      "sermon",
+      "author:zanthan-storm",
+      "year:2027"
+    ],
+    "version": 1,
+    "origin": "synced",
+    "source": {
+      "sourceType": "public-totjo-page",
+      "sourceUrls": [
+        "https://templeofthejediorder.org/sermons",
+        "https://templeofthejediorder.org/sermons/new-times-every-day"
+      ],
+      "attribution": "Temple of the Jedi Order",
+      "approvalStatus": "review-required",
+      "provenanceStatus": "recorded"
+    },
+    "sourceUrl": "https://templeofthejediorder.org/sermons/new-times-every-day",
+    "author": "Zanthan Storm",
+    "sortOrder": 0,
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "updatedAt": "2027-01-01T15:47:53.000Z",
+    "checksum": "fnv1a-e4cd3695"
+  }
+}

@@ -1,7 +1,40 @@
 {
-  "importedAt": "2026-12-31T15:15:31.000Z",
-  "checksum": "fnv1a-dec32553",
+  "importedAt": "2027-01-01T15:47:53.000Z",
+  "checksum": "fnv1a-b55d4531",
   "documents": [
+    {
+      "id": "sermon-new-times-every-day",
+      "slug": "new-times-every-day",
+      "title": "New Times... Every Day",
+      "summary": "Friends, fellow siblings in the Force, and guests standing together at the start of a new year",
+      "authorityClass": "sermon",
+      "documentType": "sermon",
+      "sourceId": "totjo-sermons",
+      "bodyMarkdown": "",
+      "tags": [
+        "sermon",
+        "author:zanthan-storm",
+        "year:2027"
+      ],
+      "version": 1,
+      "origin": "synced",
+      "source": {
+        "sourceType": "public-totjo-page",
+        "sourceUrls": [
+          "https://templeofthejediorder.org/sermons",
+          "https://templeofthejediorder.org/sermons/new-times-every-day"
+        ],
+        "attribution": "Temple of the Jedi Order",
+        "approvalStatus": "review-required",
+        "provenanceStatus": "recorded"
+      },
+      "sourceUrl": "https://templeofthejediorder.org/sermons/new-times-every-day",
+      "author": "Zanthan Storm",
+      "sortOrder": 0,
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "checksum": "fnv1a-53a2112e"
+    },
     {
       "id": "sermon-intentional-action",
       "slug": "intentional-action",
@@ -30,9 +63,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/intentional-action",
       "author": "ChaotishRabe",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "publishedAt": "2026-12-27T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-904b9180"
     },
     {
@@ -63,9 +96,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-magic-isnt-just-seasonal",
       "author": "ChaotishRabe",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-1a4d579a"
     },
     {
@@ -96,9 +129,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/be-the-magic",
       "author": "ChaotishRabe",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-2127f2e5"
     },
     {
@@ -129,9 +162,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/special-days",
       "author": "ChaotishRabe",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-463ea582"
     },
     {
@@ -162,9 +195,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/time-to-say-no",
       "author": "An MingLong",
-      "sortOrder": 4,
+      "sortOrder": 5,
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-6b895f55"
     },
     {
@@ -195,9 +228,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/happy-samhain-halloween",
       "author": "Serenity Amyntas",
-      "sortOrder": 5,
+      "sortOrder": 6,
       "publishedAt": "2026-10-30T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-248df549"
     },
     {
@@ -228,9 +261,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-price-of-knowing-a-fools-sacrifice-to-become-wise",
       "author": "Greybeard",
-      "sortOrder": 6,
+      "sortOrder": 7,
       "publishedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-c2ce235f"
     },
     {
@@ -261,9 +294,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/are-you-making-coffee-or-wine",
       "author": "ChaotishRabe",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "publishedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
       "checksum": "fnv1a-24077f53"
     },
     {
@@ -294,43 +327,10 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/may-the-wut-do-wut-now",
       "author": "Atticus",
-      "sortOrder": 8,
-      "publishedAt": "2026-10-02T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
-      "checksum": "fnv1a-2ea7fe93"
-    },
-    {
-      "id": "sermon-purpose-in-life",
-      "slug": "purpose-in-life",
-      "title": "Purpose in Life",
-      "summary": "The question “What's your purpose in life?” is one that I seldom hear anymore. It might be a function of my surroundings and my media diet, or it might be that questions like th...",
-      "authorityClass": "sermon",
-      "documentType": "sermon",
-      "sourceId": "totjo-sermons",
-      "bodyMarkdown": "",
-      "tags": [
-        "sermon",
-        "author:atticus",
-        "year:2026"
-      ],
-      "version": 1,
-      "origin": "synced",
-      "source": {
-        "sourceType": "public-totjo-page",
-        "sourceUrls": [
-          "https://templeofthejediorder.org/sermons",
-          "https://templeofthejediorder.org/sermons/purpose-in-life"
-        ],
-        "attribution": "Temple of the Jedi Order",
-        "approvalStatus": "review-required",
-        "provenanceStatus": "recorded"
-      },
-      "sourceUrl": "https://templeofthejediorder.org/sermons/purpose-in-life",
-      "author": "Atticus",
       "sortOrder": 9,
-      "publishedAt": "2026-09-25T00:00:00.000Z",
-      "updatedAt": "2026-12-31T15:15:31.000Z",
-      "checksum": "fnv1a-c03279c7"
+      "publishedAt": "2026-10-02T00:00:00.000Z",
+      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "checksum": "fnv1a-2ea7fe93"
     }
   ]
 }
