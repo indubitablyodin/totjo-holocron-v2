@@ -1,6 +1,6 @@
 {
-  "importedAt": "2027-01-01T15:47:53.000Z",
-  "checksum": "fnv1a-b55d4531",
+  "importedAt": "2027-01-02T14:26:56.000Z",
+  "checksum": "fnv1a-4d9549ca",
   "documents": [
     {
       "id": "sermon-new-times-every-day",
@@ -32,8 +32,41 @@
       "author": "Zanthan Storm",
       "sortOrder": 0,
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-53a2112e"
+    },
+    {
+      "id": "sermon-for-auld-lang-syne",
+      "slug": "for-auld-lang-syne",
+      "title": "For Auld Lang Syne",
+      "summary": "Jedi, once again, we are confronted by the eternal cycles of creation and renewal. A year comes to close, a year comes to begin. It is also the time when I listen to the song Au...",
+      "authorityClass": "sermon",
+      "documentType": "sermon",
+      "sourceId": "totjo-sermons",
+      "bodyMarkdown": "",
+      "tags": [
+        "sermon",
+        "author:chaotishrabe",
+        "year:2027"
+      ],
+      "version": 1,
+      "origin": "synced",
+      "source": {
+        "sourceType": "public-totjo-page",
+        "sourceUrls": [
+          "https://templeofthejediorder.org/sermons",
+          "https://templeofthejediorder.org/sermons/for-auld-lang-syne"
+        ],
+        "attribution": "Temple of the Jedi Order",
+        "approvalStatus": "review-required",
+        "provenanceStatus": "recorded"
+      },
+      "sourceUrl": "https://templeofthejediorder.org/sermons/for-auld-lang-syne",
+      "author": "ChaotishRabe",
+      "sortOrder": 1,
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
+      "checksum": "fnv1a-d9332bf4"
     },
     {
       "id": "sermon-intentional-action",
@@ -63,9 +96,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/intentional-action",
       "author": "ChaotishRabe",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "publishedAt": "2026-12-27T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-904b9180"
     },
     {
@@ -96,9 +129,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-magic-isnt-just-seasonal",
       "author": "ChaotishRabe",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-1a4d579a"
     },
     {
@@ -129,9 +162,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/be-the-magic",
       "author": "ChaotishRabe",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-2127f2e5"
     },
     {
@@ -162,9 +195,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/special-days",
       "author": "ChaotishRabe",
-      "sortOrder": 4,
+      "sortOrder": 5,
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-463ea582"
     },
     {
@@ -195,9 +228,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/time-to-say-no",
       "author": "An MingLong",
-      "sortOrder": 5,
+      "sortOrder": 6,
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-6b895f55"
     },
     {
@@ -228,9 +261,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/happy-samhain-halloween",
       "author": "Serenity Amyntas",
-      "sortOrder": 6,
+      "sortOrder": 7,
       "publishedAt": "2026-10-30T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-248df549"
     },
     {
@@ -261,9 +294,9 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/the-price-of-knowing-a-fools-sacrifice-to-become-wise",
       "author": "Greybeard",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "publishedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
       "checksum": "fnv1a-c2ce235f"
     },
     {
@@ -294,43 +327,10 @@
       },
       "sourceUrl": "https://templeofthejediorder.org/sermons/are-you-making-coffee-or-wine",
       "author": "ChaotishRabe",
-      "sortOrder": 8,
-      "publishedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
-      "checksum": "fnv1a-24077f53"
-    },
-    {
-      "id": "sermon-may-the-wut-do-wut-now",
-      "slug": "may-the-wut-do-wut-now",
-      "title": "May the Wut Do Wut Now?",
-      "summary": "I can still be surprised after more than sixteen years on this Jedi Path.",
-      "authorityClass": "sermon",
-      "documentType": "sermon",
-      "sourceId": "totjo-sermons",
-      "bodyMarkdown": "",
-      "tags": [
-        "sermon",
-        "author:atticus",
-        "year:2026"
-      ],
-      "version": 1,
-      "origin": "synced",
-      "source": {
-        "sourceType": "public-totjo-page",
-        "sourceUrls": [
-          "https://templeofthejediorder.org/sermons",
-          "https://templeofthejediorder.org/sermons/may-the-wut-do-wut-now"
-        ],
-        "attribution": "Temple of the Jedi Order",
-        "approvalStatus": "review-required",
-        "provenanceStatus": "recorded"
-      },
-      "sourceUrl": "https://templeofthejediorder.org/sermons/may-the-wut-do-wut-now",
-      "author": "Atticus",
       "sortOrder": 9,
-      "publishedAt": "2026-10-02T00:00:00.000Z",
-      "updatedAt": "2027-01-01T15:47:53.000Z",
-      "checksum": "fnv1a-2ea7fe93"
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "updatedAt": "2027-01-02T14:26:56.000Z",
+      "checksum": "fnv1a-24077f53"
     }
   ]
 }
